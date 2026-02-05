@@ -7,7 +7,7 @@
 
  Author : Améluc Ahognidjè <ameluc.ahognidje@protonmail.com>
  Date : 2026-02-03
- Version : 0.5.0
+ Version : 0.6.0
 """
 
 from typing import Self
@@ -47,3 +47,14 @@ class Rectangle:
         """
 
         self.height = number
+
+    def get_area(self: Self) -> int:
+        """
+         A method to calculate the area of the newly created polygon.
+
+         Returns
+         -------
+             int: the calculated area.
+        """
+
+        return self.width * self.height
