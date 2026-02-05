@@ -7,7 +7,7 @@
 
  Author : Améluc Ahognidjè <ameluc.ahognidje@protonmail.com>
  Date : 2026-02-03
- Version : 0.6.0
+ Version : 0.7.0
 """
 
 from typing import Self
@@ -58,3 +58,14 @@ class Rectangle:
         """
 
         return self.width * self.height
+
+    def get_perimeter(self: Self) -> int:
+        """
+         A method to calculate the perimeter of the newly created polygon.
+
+         Returns
+         -------
+             int: the calculated perimeter.
+        """
+
+        return (self.width + self.height) * 2
