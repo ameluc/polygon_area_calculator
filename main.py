@@ -7,5 +7,16 @@
 
  Author : Améluc Ahognidjè <ameluc.ahognidje@protonmail.com>
  Date : 2026-02-03
- Version : 0.1.0
+ Version : 0.2.0
 """
+
+from typing import Self
+
+class Rectangle:
+    """
+     A rectangle class that helps create said object with the correct properties.
+    """
+
+    def __init__(self: Self, width: int, height: int) -> None:
+        self.width = width
+        self.height = height
