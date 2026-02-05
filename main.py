@@ -7,7 +7,7 @@
 
  Author : Améluc Ahognidjè <ameluc.ahognidje@protonmail.com>
  Date : 2026-02-03
- Version : 0.8.0
+ Version : 0.9.0
 """
 
 from typing import Self
@@ -80,3 +80,17 @@ class Rectangle:
         """
 
         return ((self.width ** 2) + (self.height ** 2)) ** 0.5
+
+    def get_picture(self: Self) -> str:
+        """
+         A method to generate the shape of the newly created polygon.
+
+         Returns
+         -------
+             str: a formated string representing the polygon.
+        """
+
+        if self.width > 50 or self.height > 50:
+            return "Too big for picture."
+
+        return "\n".join(["".join(["*" for x in range(self.width)]) for y in range(self.height)])
