@@ -7,7 +7,7 @@
 
  Author : Améluc Ahognidjè <ameluc.ahognidje@protonmail.com>
  Date : 2026-02-03
- Version : 0.7.0
+ Version : 0.8.0
 """
 
 from typing import Self
@@ -69,3 +69,14 @@ class Rectangle:
         """
 
         return (self.width + self.height) * 2
+
+    def get_diagonal(self: Self) -> int:
+        """
+         A method to calculate the diagonal of the newly created polygon.
+
+         Returns
+         -------
+             int: the calculated diagonal.
+        """
+
+        return ((self.width ** 2) + (self.height ** 2)) ** 0.5
