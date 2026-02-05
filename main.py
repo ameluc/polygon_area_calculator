@@ -7,7 +7,7 @@
 
  Author : Améluc Ahognidjè <ameluc.ahognidje@protonmail.com>
  Date : 2026-02-03
- Version : 1.4.0
+ Version : 1.6.0
 """
 
 from typing import Self
@@ -125,3 +125,18 @@ class Square(Rectangle):
 
     def __str__(self: Self) -> str:
         return f"Square(side={self.side})"
+
+    def set_side(self: Self, number: int) -> None:
+        """
+         A method to change the side of the newly created polygon.
+         Since this is a square it also set the width & the the height.
+
+         Parameters
+         ----------
+         number : int
+             the number to change the sides to.
+        """
+
+        self.side = number
+        self.width = number
+        self.height = number
