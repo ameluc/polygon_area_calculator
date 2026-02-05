@@ -7,7 +7,7 @@
 
  Author : Améluc Ahognidjè <ameluc.ahognidje@protonmail.com>
  Date : 2026-02-03
- Version : 1.0.0
+ Version : 1.2.0
 """
 
 from typing import Self
@@ -111,3 +111,14 @@ class Rectangle:
         """
 
         return (self.width // shape.width) * (self.height // shape.height)
+
+class Square(Rectangle):
+    """
+     A square class that helps create said object with the correct properties.
+     It is a child class of the Rectangle class.
+    """
+
+    def __init__(self: Self, side: int) -> None:
+        self.side = side
+
+        super().__init__(self.side, self.side)
