@@ -7,7 +7,7 @@
 
  Author : Améluc Ahognidjè <ameluc.ahognidje@protonmail.com>
  Date : 2026-02-03
- Version : 0.9.0
+ Version : 1.0.0
 """
 
 from typing import Self
@@ -94,3 +94,20 @@ class Rectangle:
             return "Too big for picture."
 
         return "\n".join(["".join(["*" for x in range(self.width)]) for y in range(self.height)])
+
+    def get_amount_inside(self: Self, shape: Self | Square) -> int:
+        """
+         A method to get the amount the number of times
+         the passed in shape could fit inside the shape (with no rotations).
+
+         Parameters
+         ----------
+         shape : Rectangle or Square
+             the number to change the width to.
+
+         Returns
+         -------
+             int: the amount of the passed in shape inside the container.
+        """
+
+        return (self.width // shape.width) * (self.height // shape.height)
