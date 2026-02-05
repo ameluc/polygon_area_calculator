@@ -7,7 +7,7 @@
 
  Author : Améluc Ahognidjè <ameluc.ahognidje@protonmail.com>
  Date : 2026-02-03
- Version : 1.2.0
+ Version : 1.4.0
 """
 
 from typing import Self
@@ -122,3 +122,6 @@ class Square(Rectangle):
         self.side = side
 
         super().__init__(self.side, self.side)
+
+    def __str__(self: Self) -> str:
+        return f"Square(side={self.side})"
