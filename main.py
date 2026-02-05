@@ -7,7 +7,7 @@
 
  Author : Améluc Ahognidjè <ameluc.ahognidje@protonmail.com>
  Date : 2026-02-03
- Version : 0.2.0
+ Version : 0.3.0
 """
 
 from typing import Self
@@ -20,3 +20,6 @@ class Rectangle:
     def __init__(self: Self, width: int, height: int) -> None:
         self.width = width
         self.height = height
+
+    def __str__(self: Self) -> str:
+        return f"Rectangle(width={self.width}, height={self.height})"
