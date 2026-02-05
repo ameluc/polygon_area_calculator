@@ -7,7 +7,7 @@
 
  Author : Améluc Ahognidjè <ameluc.ahognidje@protonmail.com>
  Date : 2026-02-03
- Version : 1.6.0
+ Version : 1.8.0
 """
 
 from typing import Self
@@ -130,6 +130,22 @@ class Square(Rectangle):
         """
          A method to change the side of the newly created polygon.
          Since this is a square it also set the width & the the height.
+
+         Parameters
+         ----------
+         number : int
+             the number to change the sides to.
+        """
+
+        self.side = number
+        self.width = number
+        self.height = number
+
+    def set_width(self: Self, number: int) -> None:
+        """
+         A method to change the side of the newly created polygon.
+         Since this is a square it also set the width & the the height.
+         It is an override of the method inherited from the parent class.
 
          Parameters
          ----------
