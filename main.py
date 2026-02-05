@@ -7,7 +7,7 @@
 
  Author : Améluc Ahognidjè <ameluc.ahognidje@protonmail.com>
  Date : 2026-02-03
- Version : 0.4.0
+ Version : 0.5.0
 """
 
 from typing import Self
@@ -35,3 +35,15 @@ class Rectangle:
         """
 
         self.width = number
+
+    def set_height(self: Self, number: int) -> None:
+        """
+         A method to change the height of the newly created polygon.
+
+         Parameters
+         ----------
+         number : int
+             the number to change the height to.
+        """
+
+        self.height = number
