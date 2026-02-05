@@ -7,7 +7,7 @@
 
  Author : Améluc Ahognidjè <ameluc.ahognidje@protonmail.com>
  Date : 2026-02-03
- Version : 0.3.0
+ Version : 0.4.0
 """
 
 from typing import Self
@@ -23,3 +23,15 @@ class Rectangle:
 
     def __str__(self: Self) -> str:
         return f"Rectangle(width={self.width}, height={self.height})"
+
+    def set_width(self: Self, number: int) -> None:
+        """
+         A method to change the width of the newly created polygon.
+
+         Parameters
+         ----------
+            number : int
+                the number to change the width to.
+        """
+
+        self.width = number
